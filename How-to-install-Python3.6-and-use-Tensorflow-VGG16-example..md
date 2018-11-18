@@ -26,7 +26,14 @@ Reinstall as;
 1. pip install -I tensorflow
 1. pip install -I keras
 
+
+if you need to work with opencv please install specific version of opencv instead of opencv-3.4.3.1. [See Why](https://github.com/skvark/opencv-python/issues/114)
+* pip install opencv-python==3.4.1.15
+
 There should be lots of packages which are not installed. You can install them such like 
-pip install missingpackage;
+pip install "missingpackage";
 For example: pip install matplotlib
+
+
+
 Thanks.
